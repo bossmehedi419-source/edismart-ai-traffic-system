@@ -30,3 +30,6 @@ All materials will reflect actual project work and verified contributions.
 
 ### 4. Excel Report
 ![Excel Report](excel-report.png)
+## Project Verification
+
+[View Project Verification Letter](edismart-project-verification.pdf)
