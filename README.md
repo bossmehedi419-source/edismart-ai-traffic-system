@@ -1,96 +1,85 @@
-# 🚦 EdiSmart – AI-Powered Traffic Counting & Monitoring System
+# 🚦 EdiSmart
+### AI-Powered Smart Traffic Counting & Monitoring System for Bangladesh
 
-**An intelligent traffic monitoring solution designed for Bangladesh's diverse road environments.**
+**EdiSmart** is an AI-powered traffic monitoring initiative focused on addressing the challenges of vehicle detection, traffic counting, and traffic analysis in Bangladesh.
 
-EdiSmart is a smart traffic counting and monitoring system developed to address traffic analysis challenges in Bangladesh. It uses a YOLO-based computer vision model to detect and classify vehicles, monitor traffic flow, and generate structured reports.
+I initiated and led the development of EdiSmart, bringing together AI-based vehicle detection, real-time data processing, and traffic reporting into an integrated monitoring solution.
 
-The system is designed around Bangladeshi road conditions and vehicle types, with an evolving detection model that is continuously improved through additional training and fine-tuning.
-
----
-
-## 🌟 Key Features
-
-- 🇧🇩 **Bangladeshi Vehicle Detection:** AI-powered detection adapted to local vehicles and road environments.
-- 🚗 **Class-wise IN/OUT Counting:** Tracks traffic entering and leaving monitored areas, categorized by vehicle class.
-- ⚡ **Real-time Data Streaming:** Uses WebSocket and Redis for real-time data communication.
-- 📊 **Visual Traffic Reports:** Generates graph-based, tabular, and image-based reports.
-- 📥 **Excel Report Export:** Allows users to download traffic monitoring reports in Excel format.
+The project is designed around the diverse vehicle types and road environments found in Bangladesh.
 
 ---
+
+## 🌍 Project Vision
+
+To develop an intelligent traffic monitoring solution that can help make traffic data collection and analysis more efficient, structured, and accessible in Bangladesh.
+
+## 🚀 Key Features
+
+- 🇧🇩 Bangladeshi vehicle detection using a YOLO-based model.
+- 🚗 Class-wise IN/OUT traffic counting.
+- ⚡ Real-time data streaming through WebSocket and Redis.
+- 📊 Graph-based, tabular, and image-based traffic reports.
+- 📥 Downloadable Excel reports.
 
 ## 🧠 AI Model & Dataset
 
-EdiSmart uses a YOLO-based object detection model trained and fine-tuned on Bangladeshi vehicle images.
+EdiSmart uses a YOLO-based vehicle detection model trained and fine-tuned using Bangladeshi vehicle images.
 
-- Initial training: 8,000+ Bangladeshi vehicle images.
-- Additional fine-tuning: 8,000+ images.
-- Model improvement: Ongoing training to improve detection performance across diverse road environments.
+- Initial training dataset: 8,000+ images.
+- Additional fine-tuning dataset: 8,000+ images.
+- Total image volume used across the two stages: 16,000+ images.
 
-The dataset and model development process focus on improving vehicle recognition under local traffic conditions.
-
----
+The model is continuously evolving through additional training to improve detection across diverse road environments.
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| Python | Core development and AI integration |
-| YOLO | Vehicle detection and classification |
-| FastAPI | Backend API development |
-| WebSocket | Real-time data communication |
+| Python | Core development |
+| YOLO | Vehicle detection |
+| FastAPI | Backend API |
+| WebSocket | Real-time communication |
 | Redis | Real-time data handling |
-| Flutter | Application interface |
+| Flutter | Application development |
 
----
+## 👨‍💻 Project Initiation & Leadership
 
-## 🏗️ System Capabilities
+**Project Initiator & Project Lead — EdiSmart**
 
-1. Detects vehicles from road images or video streams.
-2. Classifies detected vehicles into relevant categories.
-3. Tracks IN/OUT traffic movement.
-4. Streams traffic data in real time.
-5. Generates visual and downloadable reports.
+I initiated EdiSmart and led its overall development direction.
 
----
+My responsibilities included:
 
-## 👨‍💻 My Role & Contributions
+- Establishing the project's vision and objectives.
+- Leading overall project planning and development coordination.
+- Contributing to system architecture and technical direction.
+- Coordinating the integration of AI-based traffic detection, real-time monitoring, and reporting components.
+- Guiding the project toward practical applications for Bangladeshi road environments.
 
-**Role: Project Lead & AI System Architect**
-
-My involvement included:
-- Leading the overall project development and coordinating the technical workflow.
-- Contributing to the system architecture and AI-based traffic monitoring approach.
-- Working with the team on the vehicle detection and traffic counting pipeline.
-- Coordinating the integration of real-time monitoring and reporting functionalities.
-
-*This section describes my project responsibilities; individual technical contributions are distinguished from the work of other team members.*
-
----
+EdiSmart involved collaborative technical development. The individual responsibilities of team members are distinct from my overall project leadership.
 
 ## 🎥 Project Demonstration
 
-[Watch the EdiSmart Project Demo](https://drive.google.com/file/d/1if7Zr6x4w3TvqQpBnMgcA5fYyk6FpLNW/view)
+[Watch the EdiSmart Demo](https://drive.google.com/file/d/1if7Zr6x4w3TvqQpBnMgcA5fYyk6FpLNW/view)
 
----
+## 🔭 Future Development
 
-## 🚀 Future Development
+The ongoing development roadmap includes:
 
-The project is being further developed with plans to explore:
-
-- Speed detection.
+- Vehicle speed detection.
 - Wrong parking detection.
 - AI-based traffic violation detection and automation.
 
-These are ongoing development goals, not features claimed as fully implemented.
+These are planned development areas and are not presented as completed features.
+
+## 🤝 Development
+
+EdiSmart was developed in collaboration with Edifice.
+
+Further technical documentation, development history, and project evidence will be added as they become available.
 
 ---
 
-## 🤝 Project & Team
-
-EdiSmart was developed with **Edifice** to explore AI-powered solutions for Bangladesh's traffic management challenges.
-
-The project reflects a collaborative effort involving AI development, backend systems, real-time data processing, and application development.
-
----
-
-**#EdiSmart #ArtificialIntelligence #MachineLearning #ComputerVision #TrafficManagement #SmartCity #Bangladesh**
+**Project:** EdiSmart  
+**Focus:** Artificial Intelligence | Computer Vision | Smart Traffic Management  
+**Country:** Bangladesh
