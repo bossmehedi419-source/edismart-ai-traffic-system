@@ -17,3 +17,16 @@ The following materials will be added as they become available:
 - Supervisor or organizational verification
 
 All materials will reflect actual project work and verified contributions.
+## System Screenshots
+
+### 1. Vehicle Detection
+![Vehicle Detection](vehicle-detection.png)
+
+### 2. Traffic Counting
+![Traffic Counting](traffic-counting.png)
+
+### 3. Real-Time Dashboard
+![Dashboard](dashboard.png)
+
+### 4. Excel Report
+![Excel Report](excel-report.png)
